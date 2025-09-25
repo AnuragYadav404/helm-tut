@@ -1,0 +1,10 @@
+helm create .
+rm -rf templates/*
+helm install postgres-chart . 
+helm upgrade postgres-chart . 
+helm template postgres . 
+
+
+When we want to create many application with different value fields:
+create different values file
+helm install <name of release> . --values <name of values file> 
